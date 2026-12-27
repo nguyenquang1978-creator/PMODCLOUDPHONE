@@ -1,0 +1,11 @@
+{
+  "name": "my-cloud-phone",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Private web dashboard for controlling authorized Android emulators through ADB",
+  "scripts": { "start": "node server.js" },
+  "dependencies": {
+    "express": "^5.1.0",
+    "multer": "^2.0.2"
+  }
+}
