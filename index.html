@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover,maximum-scale=1,user-scalable=no">
+  <meta name="theme-color" content="#101827">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <title>My Cloud Phone</title>
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+  <header class="topbar">
+    <div><div class="brand">☁ My Cloud Phone</div><small>iPad Edition · Android Cloud</small></div>
+    <span id="connection" class="pill">Đang kiểm tra…</span>
+  </header>
+
+  <main>
+    <section class="toolbar">
+      <label for="phone">Thiết bị</label>
+      <select id="phone">
+        <option value="phone1">Android 1</option>
+        <option value="phone2">Android 2</option>
+      </select>
+      <button id="refresh" class="secondary">Làm mới</button>
+      <button id="fullscreen" class="secondary">Toàn màn hình</button>
+    </section>
+
+    <div class="workspace">
+      <section class="device-area">
+        <div class="phone-shell" id="phoneShell">
+          <div class="statusbar"><span>Android Cloud</span><span>● ● ▰</span></div>
+          <div class="screen" id="screen">
+            <div class="screen-message">
+              <div class="android-mark">◉</div>
+              <h1>Android Cloud</h1>
+              <p id="screenHint">Kết nối Android Emulator để bắt đầu.</p>
+              <p class="stream-note">Khung xem trực tiếp sẽ xuất hiện sau khi tích hợp WebRTC.</p>
+            </div>
+          </div>
+          <div class="nav-hint"><span></span></div>
+        </div>
+        <div class="orientation-tools">
+          <button id="portrait" class="secondary">↕ Dọc</button>
+          <button id="landscape" class="secondary">↔ Ngang</button>
+          <button id="autoRotate" class="secondary active">⟳ Tự động</button>
+        </div>
+        <p class="hint">Hướng màn hình Android ảo; việc khóa hướng của Safari phụ thuộc phiên bản iPadOS và trình duyệt.</p>
+      </section>
+
+      <aside class="side-panel">
+        <section class="panel">
+          <h2>Điều khiển Android</h2>
+          <div class="controls">
+            <button data-action="BACK">‹<small>Quay lại</small></button>
+            <button data-action="HOME">○<small>Home</small></button>
+            <button data-action="RECENT">▢<small>Recent</small></button>
+            <button data-action="SETTINGS">⚙<small>Cài đặt</small></button>
+            <button data-action="VOLUME_DOWN">−<small>Giảm âm</small></button>
+            <button data-action="VOLUME_UP">＋<small>Tăng âm</small></button>
+            <button data-action="MUTE">♫<small>Tắt tiếng</small></button>
+          </div>
+          <button id="disconnect" class="exit">Thoát phiên xem (không tắt Android)</button>
+        </section>
+
+        <section class="panel">
+          <h2>📦 Cài đặt APK</h2>
+          <p>Chọn file APK trong ứng dụng Tệp trên iPad. Chỉ cài APK từ nguồn đáng tin cậy.</p>
+          <input id="apk" type="file" accept=".apk,application/vnd.android.package-archive">
+          <button id="install">Cài vào thiết bị đang chọn</button>
+          <p id="apkStatus" class="status-text" aria-live="polite"></p>
+        </section>
+
+        <section class="panel">
+          <h2>Trạng thái thiết bị</h2>
+          <pre id="deviceStatus">Chưa có dữ liệu</pre>
+        </section>
+      </aside>
+    </div>
+  </main>
+  <footer>My Cloud Phone · iPad Safari starter</footer>
+  <script src="/app.js"></script>
+</body>
+</html>
